@@ -20,7 +20,7 @@ Continuous integration runs the first two. Studio needs a login and a window, so
 | :--- | :--- | :--- |
 | `Standard` | A server and two clients | Every change to `src` |
 | `Full` | `Standard`, then three clients on a poor network and with deferred signals, with every case in the opposite order | A release, and a change to saved data, purchases, permissions, or trades |
-| `Solo` | One client, in one window | A computer without the memory for more. It proves nothing about other players |
+| `Solo` | One client, in one window | A computer without the memory for more. It covers what concerns one player |
 
 ```bash
 lune run session
@@ -68,7 +68,7 @@ A test place has no DataStores, so `Data` and `Store` keep everything in memory.
 
 Calls to other services of Roblox go through `src/server/Platform.luau`. A spec replaces the function it needs, and puts the old one back with `test.Finally`.
 
-A case about two players begins with a look at `test.Clients`, and does less when there is one. `Solo` then says nothing about it.
+A case about two players begins with a look at `test.Clients`, and does less when there is one, as in `Solo`.
 
 ## Rules for a case
 

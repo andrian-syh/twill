@@ -9,7 +9,7 @@
 	- Full: Standard, then the same with three clients, backwards, with deferred
 	  signals, on a poor network. It writes tests/proof.json, which a release needs.
 	- Solo: one client in one window, for a computer without the memory for more. It
-	  proves nothing about other players.
+	  covers what concerns one player.
 ]]
 
 -- // VARIABLES // --

@@ -8,7 +8,7 @@
 
 ## Proof
 
-<!-- The last line of each command you ran, the session level, and what you did not test. -->
+<!-- The last line of each command you ran, the session level, and what you tried by hand. -->
 
 ## Authorship
 

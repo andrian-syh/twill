@@ -52,7 +52,7 @@ A type has `@field Name -- What it means`, with the value it has when left out. 
 - Lune has no `game` and no `Random`. A module that touches them while it loads cannot have a unit spec, so pass the side, the clock, or the service in.
 - Types that a module exports do not pass through the link files of Wally. Types of values do.
 - In Git Bash on Windows, an argument that starts with `/` turns into a Windows path.
-- Lune does not read `if const` and `while const` yet, although Roblox does. Every tool of `rokit.toml` has to read what goes into `src`.
+- Lune does not read `if const` and `while const`, although Roblox does. Every tool of `rokit.toml` has to read what goes into `src`.
 - `lune run test` hangs when a pipe closes early, as `grep -m1` does. Write the output to a file first.
 - `src/shared/Compress` writes and reads the bytes of saved data. Its tags and layouts never change.
 - `src/server/Store/Envelope.luau` holds the format of a saved key, and `Session.luau` beside it decides who may write one. Saves of games depend on both, so a change has to read everything that was written before.

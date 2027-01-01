@@ -10,7 +10,7 @@ Twill bundles the code below, so that it needs nothing but Studio. Each part kee
 | Source | <https://github.com/fosterchild1/AptInt> |
 | License | [The Unlicense](https://unlicense.org), which asks for no notice |
 | Location | `ReplicatedStorage.Twill.Packages.AptInt` |
-| Version | A changed copy. It differs from every commit of the source, and the commit it started from is not recorded |
+| Version | A modified copy |
 
 Only `Twill.BigNumber` reaches it. AptInt does not check what it is given, so `BigNumber` refuses bad input before it gets there.
 

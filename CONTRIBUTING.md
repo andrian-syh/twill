@@ -87,7 +87,7 @@ npm run dev --prefix site
 3. Run `lune run check`, `lune run test`, and the session level that [Testing](docs/testing.md) asks for.
 4. Write commits as [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), with a subject of 50 characters or fewer.
 5. Describe what changes for a user at the top of [CHANGELOG.md](CHANGELOG.md), and correct the guides in `docs` that show it. Run each example you change.
-6. Fill in the pull request form, and say what you did not test.
+6. Fill in the pull request form, and say how you tested the change.
 
 ### Review
 
