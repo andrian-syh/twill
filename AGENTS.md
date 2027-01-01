@@ -1,8 +1,8 @@
 # Instructions for coding agents
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) for the rules of the code, and [docs/testing.md](docs/testing.md) before you write a spec.
+This file is for coding agents that work on Twill. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the rules of the code, and [docs/testing.md](docs/testing.md) before you write a spec.
 
-## Read little
+## Find the right file
 
 1. Run `lune run map`, and read `.agent/api.md`. It lists every public function on one line.
 2. Open only the file you need.
@@ -23,10 +23,10 @@ Finish every change with `lune run check` and `lune run test`. Both end with exi
 
 ## Boundaries
 
-- Ask the owner before you add, rename, or remove anything a game can call, and before you change a version.
-- Never commit, push, tag, or publish without a request that names it.
+- A maintainer approves every change to what a game can call, and every version. Ask for that before writing the code.
+- Commit, push, tag, and publish only when the request names it.
 - Never put place ids, keys, or code of a private game into this repository.
-- `lune run session` opens four Studio windows, and `lune run session Full` five, which take 8 GB of memory or more together while they load. Check the free memory first, and never start it while the person is in Play. `lune run session Solo` opens one window.
+- `lune run session` opens four Studio windows, and `lune run session Full` five, which take 8 GB of memory or more together while they load. Check the free memory first, and never start it while another playtest runs on the same computer. `lune run session Solo` opens one window.
 - Never write `tests/proof.json` by hand.
 
 ## Comment blocks
@@ -46,7 +46,7 @@ The reference on the site is made from them. A tag stays on one line, and other 
 
 A type has `@field Name -- What it means`, with the value it has when left out. The second line of a file says where it is, such as `(Twill.Store)`, or `(internal to Twill.Store)` when no game may use it.
 
-## Traps
+## Known pitfalls
 
 - `src/server/Link.luau` is replaced in the Wally package, because Wally puts the shared half elsewhere. An `@game` path in another file works in Studio and fails there.
 - Lune has no `game` and no `Random`. A module that touches them while it loads cannot have a unit spec, so pass the side, the clock, or the service in.

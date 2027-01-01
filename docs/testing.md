@@ -28,7 +28,7 @@ lune run session Full
 lune run session Solo
 ```
 
-The command builds a test place and opens it in a Studio of its own, so the place you have open stays as it is. Leave the new windows alone until they close. `Solo` opens one window. `Standard` opens four at once, and `Full` five. A session opens its windows only when those of the one before are closed. Close the Studio you work in first. The windows need the most while they load, and a computer with 16 GB of memory then moves some of it to the disk, so open nothing else meanwhile.
+The command builds a test place and opens it in a Studio of its own, so the place you have open stays as it is. Do not use the new windows, and wait until they close. `Solo` opens one window. `Standard` opens four at once, and `Full` five. A session opens its windows only when those of the one before are closed. Close every other Studio first. The windows need the most memory while they load. A computer with 16 GB then moves some of it to the disk, so open nothing else meanwhile.
 
 Only `Full` plays a third client, so run it when a change concerns a player who only watches, such as an outsider to a trade.
 

@@ -5,7 +5,7 @@ Pull requests from people and from coding agents are welcome. Everyone who takes
 ## Before you start
 
 - Report a bug with the [bug report form](https://github.com/andrian-syh/twill/issues/new/choose), and a vulnerability [in private](SECURITY.md).
-- Open a proposal before you add or change anything a game can call. The owner decides on every public name.
+- Open a proposal before you add or change anything a game can call. The maintainers decide on every public name.
 - A small fix needs no issue.
 
 ## Set up
@@ -34,7 +34,7 @@ Both commands end without a `FAILED` line on a fresh clone.
 | `lune run docs` | Writes the pages of the site: the guides from `docs`, the start from `README.md`, and the reference from `src` | No |
 | `lune run map` | Writes `.agent/api.md`, a short list of the public functions | No |
 | `lune run release` | Rehearses a release: checks the version, the changelog, and the proof, then builds | No |
-| `lune run publish` | Publishes the two Wally packages in `build/wally`. Only the owner runs it | No |
+| `lune run publish` | Publishes the two Wally packages in `build/wally`. For maintainers only | No |
 
 [Testing](docs/testing.md) says which level a change needs.
 
@@ -89,8 +89,18 @@ npm run dev --prefix site
 5. Describe what changes for a user at the top of [CHANGELOG.md](CHANGELOG.md), and correct the guides in `docs` that show it. Run each example you change.
 6. Fill in the pull request form, and say what you did not test.
 
-## Versions
+### Review
 
-The owner picks each version. It stands in `src/shared/Release.luau`, `src/server/init.luau`, both files in `packages`, and the install steps of `README.md`, and `lune run check` fails when they differ.
+A pull request is merged when `check`, `test and build`, and `site` are green, a maintainer approved it, and every conversation is resolved. It becomes one commit with the title of the pull request, so write the title as a Conventional Commit too. A new push needs a new approval.
 
-The owner releases by pushing a tag such as `v1.0.0`. The workflow `release.yml` runs `lune run release`, writes a draft, waits for the approval of the owner, and then publishes to Wally and on GitHub. Before the tag, the entry in `CHANGELOG.md` needs its date, and `tests/proof.json` has to come from `lune run session Full` on the same sources.
+## Versions and releases
+
+The maintainers choose each version. It stands in `src/shared/Release.luau`, `src/server/init.luau`, both files in `packages`, and the install steps of `README.md`, and `lune run check` fails when they differ.
+
+A maintainer releases a version in three steps:
+
+1. Give the entry in `CHANGELOG.md` its date, and run `lune run session Full` on the final sources. It writes `tests/proof.json`, and a release with a proof of other sources is refused.
+2. Push a tag such as `v1.0.0`. The workflow `release.yml` checks and builds the release, and writes a draft.
+3. Approve the run. The workflow then publishes both packages to Wally and the release on GitHub.
+
+A published version is final. Its tag never moves, Wally keeps its packages, and a correction gets a version of its own.
