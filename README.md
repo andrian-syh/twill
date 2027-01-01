@@ -31,9 +31,12 @@ Twill = "andrian-syh/twill@1.0.0"
 
 [server-dependencies]
 TwillServer = "andrian-syh/twill-server@1.0.0"
+
+[place]
+shared-packages = "game.ReplicatedStorage.Packages"
 ```
 
-Wally puts them into its own package folders, so require them from where your project file maps those folders.
+`[place]` says where your project file puts the folder `Packages`, because the server half looks for the shared one there. Require both from their package folders, such as `@game/ServerScriptService/ServerPackages/TwillServer` and `@game/ReplicatedStorage/Packages/Twill`, and not from the paths that the examples show.
 
 To save data while you test in Studio, publish the place and turn on [Studio access to API services](https://create.roblox.com/docs/cloud-services/data-stores#enable-studio-access). Without it Twill keeps data in memory. `print(Twill.Version)` shows the release you have.
 
