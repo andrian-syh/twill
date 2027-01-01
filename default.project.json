@@ -1,0 +1,34 @@
+{
+	"name": "Twill",
+	"tree": {
+		"$className": "DataModel",
+		"ReplicatedStorage": {
+			"Twill": { "$path": "src/shared" },
+			"TwillTests": {
+				"$className": "Folder",
+				"Cases": { "$path": "tests/harness/Cases.luau" },
+				"Client": { "$path": "tests/session/client" },
+				"Remotes": { "$path": "tests/harness/Remotes.luau" }
+			}
+		},
+		"ServerScriptService": {
+			"Twill": { "$path": "src/server" },
+			"TwillTests": {
+				"$className": "Folder",
+				"Main": { "$path": "tests/runner/Main.server.luau" },
+				"Engine": { "$path": "tests/engine" },
+				"Session": { "$path": "tests/session/server" },
+				"Leaving": { "$path": "tests/leaving" },
+				"Commands": { "$path": "tests/commands" },
+				"Services": { "$path": "tests/services" },
+				"Journal": { "$path": "tests/harness/Journal.luau" }
+			}
+		},
+		"StarterPlayer": {
+			"StarterPlayerScripts": {
+				"$className": "StarterPlayerScripts",
+				"TwillTests": { "$path": "tests/runner/Main.client.luau" }
+			}
+		}
+	}
+}

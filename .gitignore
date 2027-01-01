@@ -1,0 +1,18 @@
+# Made by commands
+build/
+.cache/
+.agent/
+sourcemap.json
+
+# Notes of one computer
+CLAUDE.local.md
+.claude/settings.local.json
+.env
+*.lock
+
+# Made for the site by lune run docs, npm, and Astro
+site/node_modules/
+site/dist/
+site/.astro/
+site/src/content/docs/
+site/src/sidebar.json

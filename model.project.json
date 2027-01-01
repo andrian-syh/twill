@@ -1,0 +1,14 @@
+{
+	"name": "Twill",
+	"tree": {
+		"$className": "Folder",
+		"ReplicatedStorage": {
+			"$className": "Folder",
+			"Twill": { "$path": "src/shared" }
+		},
+		"ServerScriptService": {
+			"$className": "Folder",
+			"Twill": { "$path": "src/server" }
+		}
+	}
+}

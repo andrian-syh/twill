@@ -1,0 +1,27 @@
+{
+	"name": "Twill Starter",
+	"tree": {
+		"$className": "DataModel",
+		"ReplicatedStorage": {
+			"Twill": { "$path": "src/shared" },
+			"Shared": {
+				"$className": "Folder",
+				"Remotes": { "$className": "Folder" }
+			},
+			"Client": {
+				"$className": "Folder",
+				"Controllers": { "$className": "Folder" },
+				"Modules": { "$className": "Folder" }
+			},
+			"Assets": { "$className": "Folder" }
+		},
+		"ServerScriptService": {
+			"Twill": { "$path": "src/server" },
+			"Services": { "$className": "Folder" },
+			"Modules": { "$className": "Folder" }
+		},
+		"ServerStorage": {
+			"Assets": { "$className": "Folder" }
+		}
+	}
+}

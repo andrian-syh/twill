@@ -1,0 +1,24 @@
+name: Tools
+description: Installs Node.js and the tools of rokit.toml.
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version: "24"
+        package-manager-cache: false
+
+    - name: Install the tools of rokit.toml
+      shell: bash
+      env:
+        SOURCE: https://github.com/rojo-rbx/rokit/releases/download/v1.2.0/rokit-1.2.0-linux-x86_64.zip
+        HASH: 951a7f3ec3d2a5e021fd1867d32f69f010ee4c2927f644b759578afc59c65fc0
+        GITHUB_TOKEN: ${{ github.token }}
+      run: |
+        curl -sSfL --retry 3 "$SOURCE" -o "$RUNNER_TEMP/rokit.zip"
+        echo "$HASH  $RUNNER_TEMP/rokit.zip" | sha256sum -c
+        unzip -q "$RUNNER_TEMP/rokit.zip" -d "$RUNNER_TEMP/rokit"
+        "$RUNNER_TEMP/rokit/rokit" authenticate github --token "$GITHUB_TOKEN" --skip-parse --skip-verify
+        "$RUNNER_TEMP/rokit/rokit" install --no-trust-check
+        echo "$HOME/.rokit/bin" >> "$GITHUB_PATH"

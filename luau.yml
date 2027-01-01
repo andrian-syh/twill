@@ -1,0 +1,13 @@
+# What Luau has and the roblox standard library of selene lacks.
+globals:
+  math.isfinite:
+    args:
+      - type: number
+  math.isinf:
+    args:
+      - type: number
+  math.isnan:
+    args:
+      - type: number
+  types:
+    any: true

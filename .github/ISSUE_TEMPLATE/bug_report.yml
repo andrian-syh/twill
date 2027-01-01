@@ -1,0 +1,31 @@
+name: Bug report
+description: Something fails, or the documentation states something false.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: What `Twill.Version` says, or the commit.
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: Module or page
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The shortest script that shows the problem. Remove keys, place ids, and private code.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what you expected
+      description: Quote the output of the server and of the client.
+    validations:
+      required: true

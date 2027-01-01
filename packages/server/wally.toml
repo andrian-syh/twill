@@ -1,0 +1,12 @@
+[package]
+name = "andrian-syh/twill-server"
+description = "Luau framework for Roblox: the server half"
+version = "1.0.0"
+license = "MIT"
+authors = ["andrian-syh"]
+realm = "server"
+registry = "https://github.com/UpliftGames/wally-index"
+repository = "https://github.com/andrian-syh/twill"
+
+[dependencies]
+Twill = "andrian-syh/twill@=1.0.0"

@@ -1,0 +1,4 @@
+{
+	"name": "twill-server",
+	"tree": { "$path": "src" }
+}

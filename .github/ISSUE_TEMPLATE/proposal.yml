@@ -1,0 +1,24 @@
+name: Proposal
+description: Add or change something a game can call.
+labels: [proposal]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What a game cannot do today, or does with too much code.
+    validations:
+      required: true
+  - type: textarea
+    id: shape
+    attributes:
+      label: How a game would use it
+      description: A short script that calls it.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you tried instead
+    validations:
+      required: true

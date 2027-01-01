@@ -1,0 +1,8 @@
+# The tools of contributors. People who use Twill need none of them.
+[tools]
+rojo = "rojo-rbx/rojo@7.8.1"
+lune = "lune-org/lune@0.11.2"
+stylua = "JohnnyMorganz/StyLua@2.7.0"
+selene = "Kampfkarren/selene@0.33.0"
+luau-lsp = "JohnnyMorganz/luau-lsp@1.71.0"
+wally = "UpliftGames/wally@0.3.2"
