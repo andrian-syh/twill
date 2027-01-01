@@ -4,6 +4,7 @@ on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -47,13 +48,12 @@ jobs:
           retention-days: 7
 
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
-        if: matrix.name == 'site' && github.event_name == 'push' && !github.event.repository.private
+        if: matrix.name == 'site' && github.ref == 'refs/heads/main' && !github.event.repository.fork
         with:
           path: site/dist
 
   publish:
-    # GitHub serves the pages of a private repository only on a paid plan.
-    if: github.event_name == 'push' && !github.event.repository.private
+    if: github.ref == 'refs/heads/main' && !github.event.repository.fork
     needs: verify
     runs-on: ubuntu-latest
     timeout-minutes: 10
